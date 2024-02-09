@@ -15,6 +15,7 @@ En este sentido, para el desarrollo de la app deberán utilizarse:
 * Acceso a la galería y cámara del dispositivo
 * Comprobación y solicitud de permisos
 * Fragmentos
+
 Opcionalmente se pueden incorporar los siguientes elementos:
 * Login/Logout sobre Firebase. Podrá utilizarse la librería FirebaseUI para realizar iniciar/cerrar sesión con cuentas de Facebook, Twitter o Github
 * Acceso a datos con Firestore
