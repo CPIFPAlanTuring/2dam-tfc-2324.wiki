@@ -23,7 +23,7 @@ Opcionalmente se pueden incorporar los siguientes elementos:
 * Almacenamiento en la nube con Cloud Storage
 * Preferencias con Shared Preferences.
 ## Acceso a los datos
-La persistencia se deberá realizar mediante una base de datos Firebase Storage o combinando ésta con una base de datos local SQLite (utilizando la librería ROOM), tal y como se estudió en clase. En cualquier caso, se deberá documentar convenientemente la opción elegida e incluir el esquema y/o estructurad de la base de datos.
+La persistencia local se podrá realizar mediante una base de datos Firebase Storage o combinando ésta con una base de datos local SQLite (utilizando la librería ROOM) para que la aplicación sea Offline First. En cualquier caso, se deberá documentar convenientemente la opción elegida e incluir el esquema y/o estructurad de la base de datos.
 
 ## Aplicación instalable
 La aplicación debe estar compilada para ser instalada en un dispositivo Android. Se debe incluir obligatoriamente el fichero apk en el repositorio.
