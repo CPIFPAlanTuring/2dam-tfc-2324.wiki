@@ -4,7 +4,7 @@ Se deberá desarrollar y desplegar una aplicación multiplataforma donde se demu
 
 Además, se deberán tener en cuenta los siguientes aspectos:
 
-* El proyecto de Desarrollo de Aplicaciones Multiplataforma se desarrollará **obligatoriamente** en parejas o, en todo caso, de manera individual siempre que el número de alumnos sea impar.
+* El proyecto de Desarrollo de Aplicaciones Multiplataforma se desarrollará **preferiblemente** en parejas. En el caso de que el alumno quisiera realizar el proyecto de manera individual, deberá comunicar al tutor de grupo de manera formal (correo corporativo, iPasen ...) para ser valorado su idoneidad por parte del equipo educativo.
 * Cada pareja tendrá que trabajar conjuntamente en el proyecto y mantener un detallado diario de las tareas realizadas por cada uno. Igualmente, aquellos que realicen el trabajo de forma individual, también tendrán que detallar las tareas que conllevan a la realización del proyecto.
 * Se creará en un repositorio privado de Github dando permiso al profesorado para que pueda tener acceso en todo momento al desarrollo de los proyectos que deberá contener:
   1. Código fuente de la aplicación actualizado semanalmente.
