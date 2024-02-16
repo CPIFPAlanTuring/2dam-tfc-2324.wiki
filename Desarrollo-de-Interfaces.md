@@ -9,7 +9,9 @@ Los criterios mínimos para el proyecto integrado en el módulo “Desarrollo de
 * Crear un informe que aporte valor a los usuarios.
 
 # Prototipo
-Crear un prototipo en Figma (preferiblemente) o similar, aplicando los criterios para el desarrollo de interfaces de usuario:
+Crear, al menos, dos prototipos en Figma (preferiblemente) o similar. 
+El primer prototipo, básico, será solo un primer acercamiento, un bosquejo muy simplificado de la aplicación. 
+El segundo o sucesivos prototipos representarán cómo habrá de quedar finalmente la aplicación, aplicando para ello los criterios para el desarrollo de interfaces de usuario:
 
 * Seleccionar un color dominante asociado a esa temática.
 * Seleccionar una fuente para el prototipo.
@@ -19,7 +21,7 @@ Crear un prototipo en Figma (preferiblemente) o similar, aplicando los criterios
 
 # Documentación
 * El código se encuentra correctamente comentado
-* Cada método dispone de una descripción del mismo, de sus parámetros y los valores que devuelve. 
+* Cada método dispone de una descripción del mismo, de sus parámetros y de los valores que devuelve. 
 * Se genera correctamente una documentación de salida con una herramienta automatizada, como Doxygen (preferiblemente) o similar.
 
 # Informe
