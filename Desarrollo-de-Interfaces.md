@@ -4,7 +4,7 @@ curso 2023|24<br/>
 # Requisitos mínimos
 Los criterios mínimos para el proyecto integrado en el módulo “Desarrollo de Interfaces” son:
 
-* Crear un prototipo de la aplicación.
+* Crear un prototipo básico inicial de la aplicación y otro completo final.
 * Crear la documentación de la aplicación.
 * Crear un informe que aporte valor a los usuarios.
 
