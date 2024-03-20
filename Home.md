@@ -7,23 +7,22 @@ Además, se deberán tener en cuenta los siguientes aspectos:
 * El proyecto de Desarrollo de Aplicaciones Multiplataforma se desarrollará **preferiblemente** en parejas. En el caso de que el alumno quisiera realizar el proyecto de manera individual, deberá comunicar al tutor de grupo de manera formal (correo corporativo, iPasen ...) para ser valorado su idoneidad por parte del equipo educativo.
 * Cada pareja tendrá que trabajar conjuntamente en el proyecto y mantener un detallado diario de las tareas realizadas por cada uno. Igualmente, aquellos que realicen el trabajo de forma individual, también tendrán que detallar las tareas que conllevan a la realización del proyecto.
 * Se creará en un repositorio privado de Github dando permiso al profesorado para que pueda tener acceso en todo momento al desarrollo de los proyectos que deberá contener:
-<ol>
-<li>Código fuente de la aplicación actualizado semanalmente</li>
-<li>Título del proyecto</li>
-<li>Nombre de los autores del proyecto</li>
-<li>Descripción</li>
-<li>Objetivos del proyecto</li>
-<li>Tecnologías utilizadas</li>
-<li>Esquema E/R de la base de datos</li>
-<li>Breve tutorial de uso de la aplicación con capturas de pantalla y/o material multimedia</li>
-<li>URL donde se encuentre desplegada la aplicación</li>
-<li>URL donde se encuentre desplegada la _landing page_</li>
-<li>URL donde se encuentre el diseño de la aplicación</li>
-<li>Presentación en **formato PDF**</li>
-<li>Bitácora de tareas realizadas donde se indique la fecha en que se completó cada una de ellas y qué miembro del grupo la llevó a cabo</li>
-<li>Bibliografía utilizada (manuales, enlaces a documentación, tutoriales, etc.)</li>
-<li>URL a un vídeo de **10 minutos máximo**, donde los alumnos expongan brevemente su proyecto y muestren su funcionamiento. Es importante hacer una introducción diciendo el nombre de la aplicación y de qué trata en una frase, antes de pasar a los detalles técnicos. Se puede enseñar código, pero solo fragmentos y si realmente son cosas de interés. El vídeo puede estar colgado en plataformas como Youtube, Vimeo, Dailymotion, etc.</li>
-</ol>
+1. Código fuente de la aplicación actualizado semanalmente
+2. Título del proyecto
+3. Nombre de los autores del proyecto
+4. Descripción
+5. Objetivos del proyecto
+6. Tecnologías utilizadas
+7. Esquema E/R de la base de datos
+8. Breve tutorial de uso de la aplicación con capturas de pantalla y/o material multimedia
+9. URL donde se encuentre desplegada la aplicación
+10. URL donde se encuentre desplegada la _landing page_
+11. URL donde se encuentre el diseño de la aplicación
+11. Presentación en **formato PDF**
+12. Bitácora de tareas realizadas donde se indique la fecha en que se completó cada una de ellas y qué miembro del grupo la llevó a cabo
+13. Bibliografía utilizada (manuales, enlaces a documentación, tutoriales, etc.)
+14. URL a un vídeo de **10 minutos máximo**, donde los alumnos expongan brevemente su proyecto y muestren su funcionamiento. Es importante hacer una introducción diciendo el nombre de la aplicación y de qué trata en una frase, antes de pasar a los detalles técnicos. Se puede enseñar código, pero solo fragmentos y si realmente son cosas de interés. El vídeo puede estar colgado en plataformas como Youtube, Vimeo, Dailymotion, etc.
+
 Se valorará positivamente la claridad, estructuración, eficiencia y comentarios del código, así como el uso del inglés en la documentación y/o exposición final.
 
 # Anteproyecto
