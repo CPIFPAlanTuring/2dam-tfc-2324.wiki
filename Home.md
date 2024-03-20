@@ -8,7 +8,7 @@ Además, se deberán tener en cuenta los siguientes aspectos:
 * Cada pareja tendrá que trabajar conjuntamente en el proyecto y mantener un detallado diario de las tareas realizadas por cada uno. Igualmente, aquellos que realicen el trabajo de forma individual, también tendrán que detallar las tareas que conllevan a la realización del proyecto.
 * Se creará en un repositorio privado de Github dando permiso al profesorado para que pueda tener acceso en todo momento al desarrollo de los proyectos que deberá contener:
 <ol>
-<li> Código fuente de la aplicación actualizado semanalmente</li>
+<li>Código fuente de la aplicación actualizado semanalmente</li>
 <li>Título del proyecto</li>
 <li>Nombre de los autores del proyecto</li>
 <li>Descripción</li>
