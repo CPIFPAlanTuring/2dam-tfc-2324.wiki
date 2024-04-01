@@ -1,6 +1,3 @@
-CPIFP Alan Turing<br/>
-curso 2023|24<br/>
-
 # Acceso a datos
 Se deberá implementar una app con tecnologías:
 * Ionic
