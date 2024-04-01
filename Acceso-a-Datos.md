@@ -6,6 +6,7 @@ Se deberá implementar una app con tecnologías:
 * Ionic
 * Angular
 * Capacitor
+* Strapi o Firebase (o ambos)
 
 # Requisitos mínimos
 Los criterios mínimos para el proyecto integrado en el módulo “Acceso a datos” son:
