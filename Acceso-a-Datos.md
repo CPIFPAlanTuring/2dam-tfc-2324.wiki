@@ -3,9 +3,9 @@ curso 2023|24<br/>
 
 # Acceso a datos
 Se deberá implementar una app con tecnologías:
-# ionic
-# angular
-# capacitor
+*ionic
+* angular
+* capacitor
 
 # Requisitos mínimos
 Los criterios mínimos para el proyecto integrado en el módulo “Acceso a datos” son:
